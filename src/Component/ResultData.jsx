@@ -4,6 +4,15 @@ import { Card } from "react-bootstrap";
 const ResultData = () => {
   const sampleText = `Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.`;
 
   const handleCopy = () => {
@@ -32,13 +41,13 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.`;
             marginBottom: "15px",
           }}
         >
-          <Card.Title style={{ margin: 0 }}>Sample Text Data</Card.Title>
+          <Card.Title>Response Data</Card.Title>
           <div style={{ display: "flex", gap: "15px" }}>
             <i
               className="bi bi-clipboard"
               onClick={handleCopy}
               style={{
-                fontSize: "1.5rem",
+                fontSize: "1rem",
                 cursor: "pointer",
                 color: "#0d6efd",
               }}
@@ -48,7 +57,7 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.`;
               className="bi bi-download"
               onClick={handleDownload}
               style={{
-                fontSize: "1.5rem",
+                fontSize: "1rem",
                 cursor: "pointer",
                 color: "#198754",
               }}
@@ -61,5 +70,4 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.`;
     </Card>
   );
 };
-
 export default ResultData;
