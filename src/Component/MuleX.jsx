@@ -2,6 +2,7 @@ import React from "react";
 import { Container } from "react-bootstrap";
 import Tab from "react-bootstrap/Tab";
 import Tabs from "react-bootstrap/Tabs";
+import ResultData from "./ResultData";
 
 function MuleX() {
   return (
@@ -9,7 +10,7 @@ function MuleX() {
       <Container>
         <Tabs defaultActiveKey="DataWeave" className="mb-3">
           <Tab eventKey="DataWeave" title="DataWeave">
-           DataWeave
+            <ResultData />
           </Tab>
           <Tab eventKey="profile" title="Profile">
             Tab content for Profile
